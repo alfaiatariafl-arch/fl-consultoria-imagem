@@ -1,0 +1,19 @@
+{
+  "name": "FL Alfaiataria - Consultoria de Imagem",
+  "short_name": "FL Consultoria",
+  "description": "Sistema interno de consultoria de imagem da FL Alfaiataria",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f3f0",
+  "theme_color": "#101d2c",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

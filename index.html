@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101d2c">
+  <meta name="description" content="Sistema interno de Consultoria de Imagem FL Alfaiataria">
+  <title>FL | Consultoria de Imagem</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <img src="logo.png" alt="FL Alfaiataria" onerror="this.style.display='none'">
+        <span>CONSULTORIA DE IMAGEM</span>
+      </div>
+
+      <nav>
+        <button class="nav-item active" data-page="inicio" onclick="abrirPagina('inicio')">⌂ <span>Visão geral</span></button>
+        <button class="nav-item" data-page="clientes" onclick="abrirPagina('clientes')">♙ <span>Clientes</span></button>
+        <button class="nav-item" data-page="nova" onclick="novoCliente()">＋ <span>Nova consultoria</span></button>
+        <button class="nav-item" data-page="backup" onclick="abrirPagina('backup')">▣ <span>Backup dos dados</span></button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        FL ALFAIATARIA
+        <small>Imagem, identidade e elegância.</small>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" onclick="alternarMenu()" aria-label="Abrir menu">☰</button>
+        <div>
+          <div class="top-title">FL Alfaiataria</div>
+          <div class="top-date" id="dataAtual"></div>
+        </div>
+        <span class="offline-status" id="statusConexao">● MODO LOCAL</span>
+      </header>
+
+      <section id="app" class="page-content">
+        <div class="loading">Carregando consultoria...</div>
+      </section>
+
+      <footer>FL ALFAIATARIA · CONSULTORIA DE IMAGEM</footer>
+    </main>
+  </div>
+
+  <div id="toast" class="toast" role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
